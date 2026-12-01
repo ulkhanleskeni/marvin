@@ -3,6 +3,9 @@ Project Overview
 This project analyzes book data scraped from the Marvin website.  
 The workflow includes web scraping, data cleaning and transformation, exploratory data analysis (EDA), data visualization, and bonus tasks such as machine learning, a Streamlit dashboard, and NLP on book titles.
 The main goal of the project is to collect structured book data, prepare it for analysis, identify meaningful insights, visualize the results, and demonstrate additional analytical techniques.
+What does the price of a book in a Kazakhstan online store depend on?
+Do the number of pages, genre, language and publisher help explain why some books
+cost more than others?
 ---
 Data Source
 The data was scraped from the Marvin books section.
