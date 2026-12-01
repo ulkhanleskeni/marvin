@@ -6,6 +6,9 @@ The main goal of the project is to collect structured book data, prepare it for 
 What does the price of a book in a Kazakhstan online store depend on?
 Do the number of pages, genre, language and publisher help explain why some books
 cost more than others?
+**What I learned:** I learned how to collect a large dataset (about 5,200 books) with
+a scraper and turn it into a dashboard that other people can explore. I also learned
+that prices differ a lot between genres, so averages alone can be misleading.
 ---
 Data Source
 The data was scraped from the Marvin books section.
