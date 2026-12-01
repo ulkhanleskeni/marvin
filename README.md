@@ -1,0 +1,34 @@
+Marvin Books Data Analysis Project
+Project Overview
+This project analyzes book data scraped from the Marvin website.  
+The workflow includes web scraping, data cleaning and transformation, exploratory data analysis (EDA), data visualization, and bonus tasks such as machine learning, a Streamlit dashboard, and NLP on book titles.
+The main goal of the project is to collect structured book data, prepare it for analysis, identify meaningful insights, visualize the results, and demonstrate additional analytical techniques.
+---
+Data Source
+The data was scraped from the Marvin books section.
+Website source:
+Marvin Books website
+Collected fields include:
+`record_id`
+`title`
+`price_kzt`
+`source_url`
+`language`
+`genre`
+`isbn`
+`publisher`
+`total_pages`
+---
+Project Structure
+```text
+project_folder/
+│
+├── marvin_5200_final.csv
+├── marvin_5200_cleaned.csv
+├── marvin_5200_eda_all_results.csv
+├── marvin_5200_visualizations_captions.csv
+│
+├── scraper.py
+├── cleaning.py
+├── eda.py
+├── visualization.py
