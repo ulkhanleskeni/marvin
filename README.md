@@ -11,7 +11,7 @@ cost more than others?
 What I learned:I learned how to collect a large dataset (about 5,200 books) with
 a scraper and turn it into a dashboard that other people can explore. I also learned
 that prices differ a lot between genres, so averages alone can be misleading.
----
+
 Data Source
 The data was scraped from the Marvin books section.
 Website source:
@@ -26,7 +26,7 @@ Collected fields include:
 `isbn`
 `publisher`
 `total_pages`
----
+
 Project Structure
 ```text
 project_folder/
